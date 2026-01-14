@@ -7,8 +7,8 @@ TRAIN = 0.70
 VAL = 0.15
 
 CLASSES = ["coral", "jararaca", "cascavel", "surucucu"]
-RAW_DIR = Path("../data/raw")
-OUT_DIR = Path("../data/split")
+RAW_DIR = Path("../../data/raw")
+OUT_DIR = Path("../../data/split")
 IMG_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 
 def main():

@@ -1,7 +1,7 @@
 from pathlib import Path
 from PIL import Image
 
-ROOT = Path("data_fused/raw")
+ROOT = Path("../../data_fused/raw")
 CLASSES = ["cascavel", "jararaca", "surucucu", "coral"]
 EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 

@@ -1,6 +1,6 @@
 from pathlib import Path
 
-SPLIT_DIR = Path("data_fused/split")
+SPLIT_DIR = Path("../data_fused/split")
 CLASSES = ["cascavel", "coral", "jararaca", "surucucu"]
 EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 

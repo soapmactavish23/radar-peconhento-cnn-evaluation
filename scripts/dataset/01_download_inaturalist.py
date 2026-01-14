@@ -3,7 +3,7 @@ import requests
 from pathlib import Path
 
 BASE_URL = "https://api.inaturalist.org/v1/observations"
-OUT_DIR = Path("data_fused/raw_bkp")
+OUT_DIR = Path("../../data_fused/raw")
 
 TAXA = {
     "cascavel": 30693,   # Crotalus durissus

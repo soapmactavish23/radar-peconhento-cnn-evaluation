@@ -7,8 +7,8 @@ TRAIN = 0.70
 VAL = 0.15
 TEST = 0.15
 
-RAW_DIR = Path("data_fused/raw")
-OUT_DIR = Path("data_fused/split")
+RAW_DIR = Path("../data_fused/raw")
+OUT_DIR = Path("../data_fused/split")
 
 CLASSES = ["cascavel", "jararaca", "surucucu", "coral"]
 EXTS = {".jpg", ".jpeg", ".png", ".webp"}

@@ -1,7 +1,7 @@
 from pathlib import Path
 import hashlib
 
-ROOT = Path("data_fused/raw")
+ROOT = Path("../../data_fused/raw")
 CLASSES = ["cascavel", "jararaca", "surucucu", "coral"]
 EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 

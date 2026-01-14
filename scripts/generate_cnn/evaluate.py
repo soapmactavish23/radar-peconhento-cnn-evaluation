@@ -5,7 +5,7 @@ import seaborn as sns
 import matplotlib.pyplot as plt
 from pathlib import Path
 
-DATA_DIR = Path("../data/split")
+DATA_DIR = Path("../../data/split")
 IMG_SIZE = (224,224)
 BATCH = 16
 
@@ -13,7 +13,7 @@ def main():
     gen = ImageDataGenerator(rescale=1./255)
     test = gen.flow_from_directory(DATA_DIR/"test", target_size=IMG_SIZE, batch_size=BATCH, class_mode="categorical", shuffle=False)
 
-    model = tf.keras.models.load_model("../models/mobilenetv2.keras")
+    model = tf.keras.models.load_model("../../models/mobilenetv2.keras")
     pred = model.predict(test).argmax(axis=1)
 
     print(classification_report(test.classes, pred, target_names=test.class_indices))

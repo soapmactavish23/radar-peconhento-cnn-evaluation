@@ -2,7 +2,7 @@ import tensorflow as tf
 from tensorflow.keras.preprocessing.image import ImageDataGenerator
 from pathlib import Path
 
-DATA_DIR = Path("../data/split")
+DATA_DIR = Path("../../data/split")
 IMG_SIZE = (224,224)
 BATCH = 16
 EPOCHS = 15
@@ -27,7 +27,7 @@ def main():
     model.compile(optimizer="adam", loss="categorical_crossentropy", metrics=["accuracy"])
     model.fit(train, validation_data=val, epochs=EPOCHS)
 
-    Path("../models").mkdir(exist_ok=True)
+    Path("../../models").mkdir(exist_ok=True)
     model.save("models/mobilenetv2.keras")
 
 if __name__ == "__main__":

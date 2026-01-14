@@ -1,6 +1,6 @@
 from pathlib import Path
 
-SPLIT_DIR = Path("../data/split")
+SPLIT_DIR = Path("../../data/split")
 CLASSES = ["coral", "jararaca", "cascavel", "surucucu"]
 IMG_EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 
