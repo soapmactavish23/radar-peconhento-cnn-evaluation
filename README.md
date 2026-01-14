@@ -128,3 +128,7 @@ O notebook cnn_snake_evaluation.ipynb documenta todas as etapas de forma interat
 ### 📄 Relação com o Artigo
 
 Este repositório constitui o material suplementar do artigo submetido ao SBCAS, permitindo a reprodução integral dos resultados apresentados.
+
+### Dataset
+
+[Acesso ao dataset](https://ptak.felk.cvut.cz/plants/plants/SnakeCLEF2023/SnakeCLEF2023-train-large_size.tar.gz)
