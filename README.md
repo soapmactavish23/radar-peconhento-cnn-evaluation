@@ -24,20 +24,29 @@ radar-peconhento-cnn-evaluation/
 
 ## Dataset split (70/15/15)
 
+## Dataset split (70/15/15)
+
+Resultado da execução do script `scripts/split_dataset.py`:
+
+```text
 [coral] total=90 train=62 val=13 test=15
 [jararaca] total=192 train=134 val=28 test=30
 [cascavel] total=364 train=254 val=54 test=56
 [surucucu] total=192 train=134 val=28 test=30
+```
 
 Split concluído em data/split
 
 ## Estatísticas do dataset
 
-Classe | Train | Val | Test | Total
-coral | 62 | 13 | 15 | 90
-jararaca | 134 | 28 | 30 | 192
-cascavel | 254 | 54 | 56 | 364
-surucucu | 134 | 28 | 30 | 192
+| Classe   | Train | Val | Test | Total |
+|----------|------:|----:|-----:|------:|
+| Coral    | 62    | 13  | 15   | 90    |
+| Jararaca | 134   | 28  | 30   | 192   |
+| Cascavel | 254   | 54  | 56   | 364   |
+| Surucucu | 134   | 28  | 30   | 192   |
+| **Total**| **584** | **123** | **131** | **838** |
+
 
 Total geral: 838 imagens
 
