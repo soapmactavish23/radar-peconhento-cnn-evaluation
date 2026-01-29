@@ -1,0 +1,50 @@
+{
+  "model": "resnet50",
+  "accuracy": 0.8611111111111112,
+  "auc_macro": 0.9744879304845699,
+  "report": {
+    "cascavel": {
+      "precision": 0.8146341463414634,
+      "recall": 0.8067632850241546,
+      "f1-score": 0.8106796116504854,
+      "support": 207.0
+    },
+    "coral": {
+      "precision": 0.9018691588785047,
+      "recall": 0.9323671497584541,
+      "f1-score": 0.9168646080760096,
+      "support": 207.0
+    },
+    "jararaca": {
+      "precision": 0.8291457286432161,
+      "recall": 0.7971014492753623,
+      "f1-score": 0.8128078817733991,
+      "support": 207.0
+    },
+    "surucucu": {
+      "precision": 0.8952380952380953,
+      "recall": 0.9082125603864735,
+      "f1-score": 0.9016786570743407,
+      "support": 207.0
+    },
+    "accuracy": 0.8611111111111112,
+    "macro avg": {
+      "precision": 0.8602217822753199,
+      "recall": 0.8611111111111112,
+      "f1-score": 0.8605076896435587,
+      "support": 828.0
+    },
+    "weighted avg": {
+      "precision": 0.8602217822753199,
+      "recall": 0.8611111111111112,
+      "f1-score": 0.8605076896435587,
+      "support": 828.0
+    }
+  },
+  "class_names": [
+    "cascavel",
+    "coral",
+    "jararaca",
+    "surucucu"
+  ]
+}
