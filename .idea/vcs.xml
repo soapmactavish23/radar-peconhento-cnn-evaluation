@@ -6,6 +6,9 @@
     <mapping directory="$PROJECT_DIR$/../../front-end/radar-peconhento-ui" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/../../front-end/radar_peconhento_mobile" vcs="Git" />
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/../radar-peconhento-cnn-evaluation" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../libs/core-library" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../libs/keycloak-library" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../libs/openai-library" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/../../libs/storage-library" vcs="Git" />
   </component>
 </project>
