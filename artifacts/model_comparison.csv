@@ -1,0 +1,5 @@
+Modelo,Acurácia (%),Precisão (macro),Recall (macro),F1-score (macro),AUC (macro),metrics.json
+EfficientNet-B0,87.44,,,,0.9791,artifacts\efficientnetb0\metrics.json
+ResNet50,86.11,,,,0.9745,artifacts\resnet50\metrics.json
+MobileNetV3,85.99,0.8628,0.8599,0.8608,0.9764,artifacts\mobilenetv3\metrics.json
+MobileNetV2,83.45,,,,0.9689,artifacts\mobilenetv2\metrics.json

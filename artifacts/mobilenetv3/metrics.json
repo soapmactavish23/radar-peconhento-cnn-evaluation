@@ -1,0 +1,13 @@
+{
+  "model": "MobileNetV3Large",
+  "accuracy": 0.8599033816425121,
+  "precision_macro": 0.8628469038524351,
+  "recall_macro": 0.859903381642512,
+  "f1_macro": 0.8608162477022088,
+  "auc_macro_ovr": 0.9764113514901165,
+  "img_size": [
+    224,
+    224
+  ],
+  "batch": 16
+}
