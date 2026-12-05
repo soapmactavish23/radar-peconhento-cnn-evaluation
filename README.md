@@ -10,11 +10,11 @@ Material de apoio ao manuscrito em preparação para o JBCS: *An Evaluation of O
 
 | Objetivo | Arquivo |
 |---|---|
-| Consultar a preparação e divisão do dataset | [main.ipynb](main.ipynb) |
-| Entender o treinamento padronizado | [training/01_train_eval.ipynb](training/01_train_eval.ipynb) |
-| Consultar resultados finais históricos e fine-tuning | [evaluation.ipynb](evaluation.ipynb) |
-| Auditar os modelos sem precisar do dataset | [model_audit.ipynb](model_audit.ipynb) |
-| Entender a conversão para TensorFlow Lite | [scripts/export/export_models.ipynb](scripts/export/export_models.ipynb) |
+| Consultar a preparação e divisão do dataset | [main.ipynb](notebooks/dataset/main.ipynb) |
+| Entender o treinamento padronizado | [training/01_train_eval.ipynb](notebooks/training/01_train_eval.ipynb) |
+| Consultar resultados finais históricos e fine-tuning | [evaluation.ipynb](notebooks/evaluation/evaluation.ipynb) |
+| Auditar os modelos sem precisar do dataset | [model_audit.ipynb](notebooks/audit/model_audit.ipynb) |
+| Entender a conversão para TensorFlow Lite | [scripts/export/export_models.ipynb](notebooks/export/export_models.ipynb) |
 | Consultar métricas e gráficos históricos | [artifacts/](artifacts/) |
 | Acessar os modelos preservados | [models/](models/) |
 
@@ -22,23 +22,31 @@ Material de apoio ao manuscrito em preparação para o JBCS: *An Evaluation of O
 
 ```text
 .
-├── models/                     # Modelos Keras e TFLite principais
-├── artifacts/                  # Métricas, matrizes de confusão e ROC
-├── training/
-│   └── 01_train_eval.ipynb      # Pipeline padronizado
+├── notebooks/
+│   ├── dataset/       # preparação e experimentos iniciais
+│   ├── training/      # pipeline padronizado e MobileNetV3
+│   ├── evaluation/    # avaliação histórica e fine-tuning
+│   ├── audit/         # auditoria sem dataset
+│   ├── export/        # conversão TFLite
+│   └── legacy/        # notebooks históricos
+├── models/
+│   └── legacy/        # checkpoints adicionais
+├── artifacts/
+│   ├── efficientnetb0/
+│   ├── mobilenetv2/
+│   ├── mobilenetv3/
+│   ├── resnet50/
+│   ├── legacy/        # figuras e CSV históricos
+│   └── samples/       # imagem de exemplo
 ├── scripts/
-│   ├── dataset/                # Coleta, limpeza, balanceamento e divisão
-│   ├── generate_cnn/           # Scripts de experimentos anteriores
-│   └── export/                 # Conversão e cópias de modelos
-├── mobilenet_v3/               # Experimentos adicionais
-├── main.ipynb                  # Dataset balanceado e experimentos iniciais
-├── main_bkp.ipynb              # Backup histórico
-├── cnn_snake_evaluation.ipynb  # Experimentos iniciais com dataset menor
-├── evaluation.ipynb            # Avaliação e refinamento
-├── mobile_net_v3.ipynb         # Experimento adicional MobileNetV3
-├── model_audit.ipynb           # Auditoria técnica dos modelos
+│   ├── dataset/
+│   ├── generate_cnn/
+│   └── export/        # cópias históricas TFLite
+├── README.md
 └── requirements.txt
 ```
+
+Execute a primeira célula de cada notebook para localizar a raiz do repositório. As saídas históricas foram preservadas e podem mostrar caminhos antigos. Os notebooks de treinamento e exportação podem sobrescrever arquivos: execute apenas em cópia de trabalho com backup. Os caminhos foram ajustados, mas a execução integral ainda não foi validada.
 
 ## 3. Dataset histórico
 
@@ -52,7 +60,7 @@ Quatro classes de classificação, não quatro espécies individuais: coral, jar
 | Surucucu | 960 | 205 | 207 | 1.372 |
 | **Total** | **3.840** | **820** | **828** | **5.488** |
 
-Fonte: saídas preservadas em [main.ipynb](main.ipynb). Divisão por classe com proporções nominais 70/15/15, arredondamento para baixo em treino e validação e restante para teste; seed 42.
+Fonte: saídas preservadas em [main.ipynb](notebooks/dataset/main.ipynb). Divisão por classe com proporções nominais 70/15/15, arredondamento para baixo em treino e validação e restante para teste; seed 42.
 
 Estrutura histórica esperada (não presente no GitHub):
 
@@ -108,7 +116,7 @@ Essas são as transformações documentadas nos notebooks, não uma confirmaçã
 
 ## 5. Resultados históricos
 
-Tabela registrada em [evaluation.ipynb](evaluation.ipynb), com 828 imagens de teste:
+Tabela registrada em [evaluation.ipynb](notebooks/evaluation/evaluation.ipynb), com 828 imagens de teste:
 
 | Modelo | Acurácia | Precisão macro | Recall macro | F1 macro | AUC macro OvR |
 |---|---:|---:|---:|---:|---:|
@@ -123,7 +131,7 @@ Os JSON em `artifacts/mobilenetv2/` correspondem ao resultado base de 83,45%, n�
 
 ## 6. Auditoria técnica dos modelos
 
-Resultados preservados em [model_audit.ipynb](model_audit.ipynb). A auditoria não requer o dataset original.
+Resultados preservados em [model_audit.ipynb](notebooks/audit/model_audit.ipynb). A auditoria não requer o dataset original.
 
 | Modelo TFLite | Tensores Float32 | Tensores Float16 | Tensores Int32 |
 |---|---:|---:|---:|
@@ -167,7 +175,7 @@ python -m pip install -r requirements.txt
 python -m jupyterlab
 ```
 
-No PyCharm, selecione o interpretador existente em `.venv/Scripts/python.exe` no Windows ou `.venv/bin/python` em Linux/macOS. Abra `model_audit.ipynb`, selecione esse ambiente como kernel e execute as células em ordem. Não é necessário executar os notebooks de treinamento para a auditoria.
+No PyCharm, selecione o interpretador existente em `.venv/Scripts/python.exe` no Windows ou `.venv/bin/python` em Linux/macOS. Abra `notebooks/audit/model_audit.ipynb`, selecione esse ambiente como kernel e execute as células em ordem. Não é necessário executar os notebooks de treinamento para a auditoria.
 
 ## 8. Integração com o Radar Peçonhento
 
