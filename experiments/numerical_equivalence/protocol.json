@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "seed": 42,
+  "synthetic_images": 20,
+  "real_images_planned": 20,
+  "repetitions": 3,
+  "labels": [
+    "cascavel",
+    "coral",
+    "jararaca",
+    "surucucu"
+  ],
+  "models": {
+    "EfficientNet-B0": {
+      "shape": [
+        1,
+        224,
+        224,
+        3
+      ],
+      "tensor_atol": 0
+    },
+    "MobileNetV2": {
+      "shape": [
+        1,
+        320,
+        320,
+        3
+      ],
+      "tensor_atol": 0.000001
+    },
+    "ResNet50": {
+      "shape": [
+        1,
+        224,
+        224,
+        3
+      ],
+      "tensor_atol": 0.00002
+    }
+  },
+  "output_shape": [
+    1,
+    4
+  ],
+  "dtype": "float32",
+  "byte_order": "little",
+  "layout": "NHWC",
+  "output_atol": 0.001,
+  "argmax_agreement_target": 1,
+  "lossless_rgb_exact": true,
+  "commits": {
+    "flutter": "091c39265004c1e52d87078d7dd88eab4ec45aa8",
+    "python": "dbd454ef9f26e11d115782750375fb7daeb555a1"
+  }
+}

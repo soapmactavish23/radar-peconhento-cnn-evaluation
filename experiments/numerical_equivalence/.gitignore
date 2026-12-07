@@ -1,0 +1,7 @@
+fixtures/synthetic/
+manifests/synthetic.json
+results/*/*
+!results/*/.gitkeep
+__pycache__/
+.venv/
+/fixtures/real/
